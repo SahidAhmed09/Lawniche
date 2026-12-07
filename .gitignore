@@ -1,0 +1,10 @@
+node_modules
+.next
+.vercel
+.claude
+.impeccable
+archive
+.env*
+*.log
+SEO-PLAN.md
+PRODUCT.md
